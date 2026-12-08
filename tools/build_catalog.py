@@ -50,11 +50,11 @@ FIGURES = [
     ("rvt-future", "robocop,terminator", "Video games", "Future RoboCop", "future robocop", "endoglow,endo glow,sarah,lot"),
     ("rvt-rocket", "robocop,terminator", "Video games", "RoboCop with Rocket Launcher", "robocop+rocket launcher|rocket launcher+robocop", "endoglow,endo glow,sarah,lot"),
     ("rvt-flame", "robocop,terminator", "Video games", "RoboCop with Flamethrower", "robocop+flamethrower|robocop+flame thrower", "endoglow,endo glow,sarah,lot"),
-    ("rvt-plasma", "robocop,terminator", "Video games", "T-800 with Plasma Rifle", "plasma rifle", "endoglow,endo glow,sarah,lot"),
+    ("rvt-plasma", "robocop,terminator", "Video games", "T-800 with Plasma Rifle", "plasma rifle", "endoglow,endo glow,sarah,lot,metal mash,future war"),
     ("rvt-ed209", "robocop,terminator", "Video games", "ED-209 (RoboCop vs. Terminator video game)", "ed 209+terminator", "endoglow,endo glow,sarah,lot"),
     ("rvt", "robocop,terminator", "Video games", "Other RoboCop vs. Terminator figures",
      "robocop+terminator|endocop|endoskeleton assault|heavy gunner|terminator dog|robocop+rocket launcher|robocop+flamethrower|robocop+flame thrower|future robocop|plasma rifle",
-     "endoglow,endo glow,sarah,lot"),
+     "endoglow,endo glow,sarah,lot,metal mash,future war"),
 
     # ===== Terminator =====
     ("term-darkfate", "terminator", "Later films", "Terminator: Dark Fate (T-800 and Sarah Connor)", "dark fate", ""),

@@ -409,6 +409,14 @@ def sort_listings(by_fig):
         listings.sort(key=lambda x: (x.get("source") != "neca", x["price"] + (x["shipping"] or 0)))
 
 
+def listing_number(item):
+    """The eBay listing number, the same for every variation of one listing."""
+    if item.get("legacyItemId"):
+        return str(item["legacyItemId"])
+    parts = str(item.get("itemId") or "").split("|")
+    return parts[1] if len(parts) > 1 and parts[1] else str(item.get("itemId") or "")
+
+
 def fetch_all(ebay, catalog, settings):
     """Run the broad searches and sort every good listing into its figure.
     Returns (listings by figure id, number of searches that worked)."""
@@ -425,9 +433,12 @@ def fetch_all(ebay, catalog, settings):
         kept = 0
         for item in items:
             item_id = item.get("itemId")
-            if not item_id or item_id in seen:
+            # A listing with several variations comes back once per variation
+            # ("v1|<listing>|<variation>"), so count each listing number once.
+            listing_key = listing_number(item)
+            if not item_id or listing_key in seen:
                 continue
-            seen.add(item_id)
+            seen.add(listing_key)
             fid, listing = keep_item(item, catalog, settings)
             if listing:
                 by_fig[fid].append(listing)

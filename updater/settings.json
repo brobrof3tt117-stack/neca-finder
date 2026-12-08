@@ -20,7 +20,7 @@
   "_hide_words_help": "Any listing whose title contains one of these words or phrases is hidden. They usually mean the figure is opened, used, loose, fake, a bundle, or not a figure at all.",
   "hide_words": [
     "used", "pre owned", "preowned", "opened", "open box", "box opened", "opened box", "unboxed", "out of box", "oob",
-    "loose", "no box", "without box", "box only", "empty box", "no packaging", "displayed", "incomplete", "missing",
+    "loose", "cib", "no box", "without box", "box only", "empty box", "no packaging", "displayed", "incomplete", "missing",
     "figure only", "figures only", "no accessories", "parts", "for parts", "spares", "repair", "broken",
     "lot", "lots", "bundle", "job lot", "set of", "x2", "x3", "2x", "3x", "pcs", "bulk", "combo", "sold individually", "pieces only", "piece only", "u pick", "you pick", "pick one", "pick your", "choose", "your choice",
     "custom", "3d print", "3d printed", "printed", "kitbash", "repaint", "fan made", "replica", "prop", "knockoff", "knock off",
@@ -35,7 +35,7 @@
   ],
 
   "_maybe_hide_words_help": "These words often mean a loose figure, so the listing is hidden UNLESS the title also says sealed, NIB, MISB, MOC or new in box.",
-  "maybe_hide_words": ["complete", "never removed"],
+  "maybe_hide_words": ["complete", "never removed", "great condition", "good condition", "excellent condition", "near mint", "mint condition"],
   "sealed_words": [
     "sealed", "factory sealed", "nisb", "misb", "nib", "mib", "moc", "mip", "nip", "nrfb", "new in box", "new in package",
     "brand new", "unopened", "never opened"
@@ -44,7 +44,7 @@
   "_hide_pairs_help": "A title is hidden when it has BOTH words of any pair. These catch sellers' bundles of two different figures.",
   "hide_pairs": [
     ["outpost", "last stand"], ["outpost", "station survival"], ["last stand", "station survival"],
-    ["predator", "terminator"], ["ripley", "bishop"], ["dutch", "falconer"], ["dutch", "lava planet"], ["only", "accessory"], ["only", "torch"], ["only", "weapon"], ["only", "mask"], ["only", "gun"], ["only", "head"], ["ripley", "vasquez"], ["ripley", "drake"], ["ripley", "power loader"], ["ripley", "queen"], ["big chap", "ultimate warrior"], ["creature pk", "weapon pk"], ["predator", "robocop"], ["alien", "robocop"], ["predator", "macready"], ["alien", "terminator"]
+    ["predator", "terminator"], ["ripley", "bishop"], ["dutch", "falconer"], ["dutch", "lava planet"], ["only", "accessory"], ["only", "torch"], ["only", "weapon"], ["only", "mask"], ["only", "gun"], ["only", "head"], ["ripley", "vasquez"], ["ripley", "drake"], ["ripley", "power loader"], ["ripley", "queen"], ["big chap", "ultimate warrior"], ["creature pk", "weapon pk"], ["predator", "robocop"], ["alien", "robocop"], ["predator", "macready"], ["alien", "terminator"], ["ripley", "astronaut"], ["night cougar", "panther"]
   ],
 
   "_box_warning_help": "Listings that mention these words still show up (the figure is still sealed) but get a yellow 'box damage mentioned' tag.",
